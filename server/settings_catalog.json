@@ -1,0 +1,1423 @@
+{
+ "_note": "Settings from the SWG Source configs repo (github.com/SWG-Source/configs). Only keys present in your .cfg files are shown. section = the [section] the key lives in, or * for any. Add your own entries freely.",
+ "newbieTutorialEnabled": {
+  "category": "Gameplay Basics",
+  "label": "New Player Tutorial",
+  "type": "enum",
+  "help": "1 = new characters start in the tutorial.",
+  "file": "localOptions",
+  "section": "CentralServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "serverLoadLevel": {
+  "category": "Gameplay Basics",
+  "label": "Server Load Level",
+  "type": "enum",
+  "help": "How many zone instances spin up: light (one group), medium (a few groups), heavy (live-like).",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "light",
+   "medium",
+   "heavy"
+  ]
+ },
+ "maxHousingLots": {
+  "category": "Gameplay Basics",
+  "label": "Max Housing Lots",
+  "type": "int",
+  "help": "Housing lots each character can use.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 1,
+  "max": 500
+ },
+ "idleLogoutTimeSec": {
+  "category": "Gameplay Basics",
+  "label": "Idle Logout (seconds)",
+  "type": "int",
+  "help": "How long a character can be idle before being logged off.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 30,
+  "max": 86400
+ },
+ "adminGodToAll": {
+  "category": "Gameplay Basics",
+  "label": "God Mode for Everyone",
+  "type": "enum",
+  "help": "DANGER: gives every account god mode. Should be false on a public server.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "adminGodToAllGodLevel": {
+  "category": "Gameplay Basics",
+  "label": "God Level for Everyone",
+  "type": "int",
+  "help": "God level used when 'God Mode for Everyone' is on.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 50
+ },
+ "spawnAllResources": {
+  "category": "Gameplay Basics",
+  "label": "Spawn All Resources",
+  "type": "enum",
+  "help": "true = every resource type spawns; false = only some.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "grantGift": {
+  "category": "Gameplay Basics",
+  "label": "Life Day Gift",
+  "type": "enum",
+  "help": "Lets players radial the Life Day tree for a present and badge.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "mountsEnabled": {
+  "category": "Gameplay Basics",
+  "label": "Mounts",
+  "type": "enum",
+  "help": "Allows mounts.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "allowPlayersToPackVendors": {
+  "category": "Gameplay Basics",
+  "label": "Players Can Pack Vendors",
+  "type": "enum",
+  "help": "Lets players pick up their vendors.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "dailyMissionXpLimit": {
+  "category": "Gameplay Basics",
+  "label": "Daily Mission XP Limit",
+  "type": "int",
+  "help": "Daily limit on XP handouts from mission terminals.",
+  "file": "localOptions",
+  "section": "Custom",
+  "min": 0,
+  "max": 100000
+ },
+ "itvMinUsageLevel": {
+  "category": "Gameplay Basics",
+  "label": "ITV Minimum Level",
+  "type": "int",
+  "help": "Minimum level to use an ITV.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "min": 0,
+  "max": 90
+ },
+ "xpMultiplier": {
+  "category": "Bonuses",
+  "label": "XP Multiplier",
+  "type": "float",
+  "help": "Multiplies experience gained. 1 = normal.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0.1,
+  "max": 50
+ },
+ "gcwPointBonus": {
+  "category": "Bonuses",
+  "label": "GCW Point Bonus",
+  "type": "float",
+  "help": "Multiplies GCW points earned.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 50
+ },
+ "gcwTokenBonus": {
+  "category": "Bonuses",
+  "label": "GCW Token Bonus",
+  "type": "float",
+  "help": "Multiplies GCW tokens earned.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 50
+ },
+ "dutyTokenBonus": {
+  "category": "Bonuses",
+  "label": "Duty Token Bonus",
+  "type": "float",
+  "help": "Multiplies duty tokens.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 50
+ },
+ "heroicTokenBonus": {
+  "category": "Bonuses",
+  "label": "Heroic Token Bonus",
+  "type": "float",
+  "help": "Multiplies heroic tokens.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 50
+ },
+ "bfTokenBonus": {
+  "category": "Bonuses",
+  "label": "Battlefield Token Bonus",
+  "type": "float",
+  "help": "Battlefield token bonus (0 = none).",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 50
+ },
+ "harvesterExtractionRateMultiplier": {
+  "category": "Bonuses",
+  "label": "Harvester Extraction Multiplier",
+  "type": "float",
+  "help": "Multiplies harvester output. The file lists this key twice; the last one is used and edited.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0.1,
+  "max": 50
+ },
+ "chroniclesXpModifier": {
+  "category": "Bonuses",
+  "label": "Chronicles XP Modifier",
+  "type": "float",
+  "help": "Multiplies Chronicles XP.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 50
+ },
+ "halloweenCoinLimit": {
+  "category": "Bonuses",
+  "label": "Galactic Moon Festival Coin Limit",
+  "type": "int",
+  "help": "Daily coin limit during the festival.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 100000
+ },
+ "gcwraid": {
+  "category": "Events",
+  "label": "GCW Raids",
+  "type": "enum",
+  "help": "GCW raids on Theed, Coronet, Bestine and Anchorhead, plus cheerleader events.",
+  "file": "localOptions",
+  "section": "EventTeam",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "anniversary": {
+  "category": "Events",
+  "label": "Anniversary Event",
+  "type": "enum",
+  "help": "Anniversary event on or off.",
+  "file": "localOptions",
+  "section": "EventTeam",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "forceFoolsDay": {
+  "category": "Events",
+  "label": "Force April Fools Skits",
+  "type": "enum",
+  "help": "Forces the April Fools cantina skits.",
+  "file": "localOptions",
+  "section": "EventTeam",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "goldenTicket": {
+  "category": "Events",
+  "label": "Golden Ticket Lottery",
+  "type": "enum",
+  "help": "Golden ticket lottery event on or off.",
+  "file": "localOptions",
+  "section": "EventTeam",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "goldenTicketsAvailable": {
+  "category": "Events",
+  "label": "Golden Tickets Available",
+  "type": "int",
+  "help": "Total golden tickets available.",
+  "file": "localOptions",
+  "section": "EventTeam",
+  "min": 0,
+  "max": 100000
+ },
+ "goldenTicketDropChance": {
+  "category": "Events",
+  "label": "Golden Ticket Drop Chance (%)",
+  "type": "int",
+  "help": "0 = never drops, 100 = always drops.",
+  "file": "localOptions",
+  "section": "EventTeam",
+  "min": 0,
+  "max": 100
+ },
+ "restussEvent": {
+  "category": "Events",
+  "label": "Restuss Auto-Complete",
+  "type": "enum",
+  "help": "true = Restuss jumps straight to the completed stage.",
+  "file": "localOptions",
+  "section": "EventTeam",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "restussPhase": {
+  "category": "Events",
+  "label": "Restuss Stage",
+  "type": "enum",
+  "help": "0 = ready for invasion, 1 = invasion, 2 = final PvP stage.",
+  "file": "localOptions",
+  "section": "EventTeam",
+  "options": [
+   "0",
+   "1",
+   "2"
+  ]
+ },
+ "restussProgressionOn": {
+  "category": "Events",
+  "label": "Restuss Progression",
+  "type": "enum",
+  "help": "true = the Restuss event moves through its stages.",
+  "file": "localOptions",
+  "section": "EventTeam",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "lifeday": {
+  "category": "Events",
+  "label": "Life Day",
+  "type": "enum",
+  "help": "Life Day holiday event. On or off.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "loveday": {
+  "category": "Events",
+  "label": "Festival of Love",
+  "type": "enum",
+  "help": "Ewok Festival of Love. On or off.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "halloween": {
+  "category": "Events",
+  "label": "Galactic Moon Festival",
+  "type": "enum",
+  "help": "Halloween event. On or off.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "foolsDay": {
+  "category": "Events",
+  "label": "April Fools",
+  "type": "enum",
+  "help": "April Fools cantina skits. On or off.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "empireday_ceremony": {
+  "category": "Events",
+  "label": "Empire Day",
+  "type": "enum",
+  "help": "Empire Day ceremony. On or off.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "Death_Watch": {
+  "category": "Dungeons",
+  "label": "Death Watch Bunker",
+  "type": "enum",
+  "help": "1 = open (everything spawns), 0 = closed.",
+  "file": "localOptions",
+  "section": "Dungeon",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "Geonosian": {
+  "category": "Dungeons",
+  "label": "Geonosian Bunker",
+  "type": "enum",
+  "help": "1 = open (everything spawns), 0 = closed.",
+  "file": "localOptions",
+  "section": "Dungeon",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "Corellian_Corvette_Neutral": {
+  "category": "Dungeons",
+  "label": "Corellian Corvette - Neutral",
+  "type": "enum",
+  "help": "1 = open (everything spawns), 0 = closed.",
+  "file": "localOptions",
+  "section": "Dungeon",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "Corellian_Corvette_Imperial": {
+  "category": "Dungeons",
+  "label": "Corellian Corvette - Imperial",
+  "type": "enum",
+  "help": "1 = open (everything spawns), 0 = closed.",
+  "file": "localOptions",
+  "section": "Dungeon",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "Corellian_Corvette_Rebel": {
+  "category": "Dungeons",
+  "label": "Corellian Corvette - Rebel",
+  "type": "enum",
+  "help": "1 = open (everything spawns), 0 = closed.",
+  "file": "localOptions",
+  "section": "Dungeon",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "minutesActiveToUnaccessed": {
+  "category": "Vendors & Bazaar",
+  "label": "Active to Unaccessed (minutes)",
+  "type": "int",
+  "help": "Minutes before an active vendor counts as unaccessed.",
+  "file": "localOptions",
+  "section": "CommodityServer",
+  "min": 1,
+  "max": 1000000
+ },
+ "minutesUnaccessedToEndangered": {
+  "category": "Vendors & Bazaar",
+  "label": "Unaccessed to Endangered (minutes)",
+  "type": "int",
+  "help": "Minutes before an unaccessed vendor is endangered.",
+  "file": "localOptions",
+  "section": "CommodityServer",
+  "min": 1,
+  "max": 1000000
+ },
+ "minutesEmptyToEndangered": {
+  "category": "Vendors & Bazaar",
+  "label": "Empty to Endangered (minutes)",
+  "type": "int",
+  "help": "Minutes before an empty vendor is endangered.",
+  "file": "localOptions",
+  "section": "CommodityServer",
+  "min": 1,
+  "max": 1000000
+ },
+ "minutesEndangeredToRemoved": {
+  "category": "Vendors & Bazaar",
+  "label": "Endangered to Removed (minutes)",
+  "type": "int",
+  "help": "Minutes before an endangered vendor is removed.",
+  "file": "localOptions",
+  "section": "CommodityServer",
+  "min": 1,
+  "max": 1000000
+ },
+ "minutesVendorAuctionTimer": {
+  "category": "Vendors & Bazaar",
+  "label": "Vendor Listing Time (minutes)",
+  "type": "int",
+  "help": "Minutes a vendor listing lasts.",
+  "file": "localOptions",
+  "section": "CommodityServer",
+  "min": 1,
+  "max": 1000000
+ },
+ "minutesVendorItemTimer": {
+  "category": "Vendors & Bazaar",
+  "label": "Vendor Item Time (minutes)",
+  "type": "int",
+  "help": "Minutes an unsold vendor item is kept.",
+  "file": "localOptions",
+  "section": "CommodityServer",
+  "min": 1,
+  "max": 1000000
+ },
+ "minutesBazaarAuctionTimer": {
+  "category": "Vendors & Bazaar",
+  "label": "Bazaar Listing Time (minutes)",
+  "type": "int",
+  "help": "Minutes a bazaar listing lasts.",
+  "file": "localOptions",
+  "section": "CommodityServer",
+  "min": 1,
+  "max": 1000000
+ },
+ "minutesBazaarItemTimer": {
+  "category": "Vendors & Bazaar",
+  "label": "Bazaar Item Time (minutes)",
+  "type": "int",
+  "help": "Minutes an unsold bazaar item is kept.",
+  "file": "localOptions",
+  "section": "CommodityServer",
+  "min": 1,
+  "max": 1000000
+ },
+ "maxAuctionsPerPlayer": {
+  "category": "Vendors & Bazaar",
+  "label": "Max Listings per Player",
+  "type": "int",
+  "help": "Simultaneous listings per player.",
+  "file": "localOptions",
+  "section": "CommodityServer",
+  "min": 1,
+  "max": 1000
+ },
+ "enableVeteranRewards": {
+  "category": "Veteran Rewards",
+  "label": "Veteran Rewards",
+  "type": "enum",
+  "help": "Master switch for veteran rewards.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "veteranDebugTriggerAll": {
+  "category": "Veteran Rewards",
+  "label": "Grant All Rewards (debug)",
+  "type": "enum",
+  "help": "1 = every account gets every veteran reward regardless of age.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "veteranDebugEnableOverrideAccountAge": {
+  "category": "Veteran Rewards",
+  "label": "Account Age Override (days)",
+  "type": "int",
+  "help": "Pretend every account is this many days old.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 99999
+ },
+ "flashSpeederReward": {
+  "category": "Veteran Rewards",
+  "label": "Flash Speeder Reward",
+  "type": "enum",
+  "help": "Hand out this reward.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "combatUpgradeReward": {
+  "category": "Veteran Rewards",
+  "label": "Combat Upgrade Reward",
+  "type": "enum",
+  "help": "Hand out this reward.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "seGogglesReward": {
+  "category": "Veteran Rewards",
+  "label": "SE Goggles Reward",
+  "type": "enum",
+  "help": "Hand out this reward.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "enableCovertImperialMercenary": {
+  "category": "Mercenaries",
+  "label": "Covert Imperial Mercenary",
+  "type": "enum",
+  "help": "Neutral players can sign up as covert imperial mercenaries.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "enableOvertImperialMercenary": {
+  "category": "Mercenaries",
+  "label": "Overt Imperial Mercenary",
+  "type": "enum",
+  "help": "Neutral players can sign up as overt imperial mercenaries.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "enableCovertRebelMercenary": {
+  "category": "Mercenaries",
+  "label": "Covert Rebel Mercenary",
+  "type": "enum",
+  "help": "Neutral players can sign up as covert rebel mercenaries.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "enableOvertRebelMercenary": {
+  "category": "Mercenaries",
+  "label": "Overt Rebel Mercenary",
+  "type": "enum",
+  "help": "Neutral players can sign up as overt rebel mercenaries.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "gcwcitykeren": {
+  "category": "GCW Invasions",
+  "label": "Keren Invasions",
+  "type": "enum",
+  "help": "GCW invasions of Keren (shown on the planet map).",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "gcwcitybestine": {
+  "category": "GCW Invasions",
+  "label": "Bestine Invasions",
+  "type": "enum",
+  "help": "GCW invasions of Bestine (shown on the planet map).",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "gcwcitydearic": {
+  "category": "GCW Invasions",
+  "label": "Dearic Invasions",
+  "type": "enum",
+  "help": "GCW invasions of Dearic (shown on the planet map).",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "gcwInvasionCityMaximumRunning": {
+  "category": "GCW Invasions",
+  "label": "Max Invasions at Once",
+  "type": "int",
+  "help": "How many city invasions can run at the same time.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 10
+ },
+ "gcwInvasionCycleTime": {
+  "category": "GCW Invasions",
+  "label": "Invasion Cycle Time",
+  "type": "int",
+  "help": "Delay between invasions (1 = back to back).",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 1000
+ },
+ "serverSpawnLimit": {
+  "category": "Spawning & Performance",
+  "label": "Server Spawn Limit",
+  "type": "int",
+  "help": "How many spawns are allowed on the server.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 100,
+  "max": 1000000
+ },
+ "disableAreaSpawners": {
+  "category": "Spawning & Performance",
+  "label": "Disable Area Spawners",
+  "type": "enum",
+  "help": "true = area spawners are off.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "disablePatrolSpawners": {
+  "category": "Spawning & Performance",
+  "label": "Disable Patrol Spawners",
+  "type": "enum",
+  "help": "true = patrol spawners are off.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "hibernateEnabled": {
+  "category": "Spawning & Performance",
+  "label": "Hibernation",
+  "type": "enum",
+  "help": "Lets distant, unused objects hibernate.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "hibernateDistance": {
+  "category": "Spawning & Performance",
+  "label": "Hibernate Distance",
+  "type": "float",
+  "help": "Distance at which objects hibernate.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 1,
+  "max": 1000
+ },
+ "maxItemAttribBonus": {
+  "category": "Spawning & Performance",
+  "label": "Max Item Attribute Bonus",
+  "type": "int",
+  "help": "Cap on looted augmentation stat values.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 10000
+ },
+ "maxSocketSkillModBonus": {
+  "category": "Spawning & Performance",
+  "label": "Max Socket Skill Mod",
+  "type": "int",
+  "help": "Cap on socket skill mods (incl. SEAs).",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 10000
+ },
+ "maxObjectSkillModBonus": {
+  "category": "Spawning & Performance",
+  "label": "Max Object Skill Mod",
+  "type": "int",
+  "help": "Cap on object skill mods.",
+  "file": "localOptions",
+  "section": "GameServer",
+  "min": 0,
+  "max": 10000
+ },
+ "builderEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Builder Enabled (master switch)",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "devEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Dev",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "weaponsEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Weapons",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "armorEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Armor",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "skillsEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Skills",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "commandsEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Commands",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "resourcesEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Resources",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "creditsEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Credits",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "factionEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Faction",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "vehiclesEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Vehicles",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "shipsEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Ships",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "craftingEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Crafting",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "deedsEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Deeds",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "pahallEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Pahall",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "miscitemEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Miscitem",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "jediEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Jedi",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "BestResourcesEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Best resources",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "HeroicFlagEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Heroic flag",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "DraftSchematicsEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Draft schematics",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "buffsEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Buffs",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "warpsEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Warps",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "questEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Quest",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "petsEnabled": {
+  "category": "Character Builder (frog)",
+  "label": "Pets",
+  "type": "enum",
+  "help": "1 = this part of the frog builder tool is available. Turn off on public servers.",
+  "file": "localOptions",
+  "section": "CharacterBuilder",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "rlsEnabled": {
+  "category": "Rare Loot (ground)",
+  "label": "Rare Loot System",
+  "type": "enum",
+  "help": "Turns ground rare loot chests on or off.",
+  "file": "rare_loot",
+  "section": "GameServer",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "rlsDropChance": {
+  "category": "Rare Loot (ground)",
+  "label": "Drop Chance (%)",
+  "type": "float",
+  "help": "Chance a kill rolls rare loot.",
+  "file": "rare_loot",
+  "section": "GameServer",
+  "min": 0,
+  "max": 100
+ },
+ "rlsMaxLevelsBelowPlayerLevel": {
+  "category": "Rare Loot (ground)",
+  "label": "Max Levels Below Player",
+  "type": "int",
+  "help": "How far below the player's level a target can be.",
+  "file": "rare_loot",
+  "section": "GameServer",
+  "min": 0,
+  "max": 90
+ },
+ "rlsMaxLevelsAbovePlayerLevel": {
+  "category": "Rare Loot (ground)",
+  "label": "Max Levels Above Player",
+  "type": "int",
+  "help": "How far above the player's level a target can be.",
+  "file": "rare_loot",
+  "section": "GameServer",
+  "min": 0,
+  "max": 90
+ },
+ "rlsRareDropChance": {
+  "category": "Rare Loot (ground)",
+  "label": "Rare Weight",
+  "type": "int",
+  "help": "Weight for a Rare chest.",
+  "file": "rare_loot",
+  "section": "GameServer",
+  "min": 0,
+  "max": 100
+ },
+ "rlsExceptionalDropChance": {
+  "category": "Rare Loot (ground)",
+  "label": "Exceptional Weight",
+  "type": "int",
+  "help": "Weight for an Exceptional chest.",
+  "file": "rare_loot",
+  "section": "GameServer",
+  "min": 0,
+  "max": 100
+ },
+ "rlsLegendaryDropChance": {
+  "category": "Rare Loot (ground)",
+  "label": "Legendary Weight",
+  "type": "int",
+  "help": "Weight for a Legendary chest.",
+  "file": "rare_loot",
+  "section": "GameServer",
+  "min": 0,
+  "max": 100
+ },
+ "rlsMinDistanceFromLastLoot": {
+  "category": "Rare Loot (ground)",
+  "label": "Min Distance From Last Loot",
+  "type": "int",
+  "help": "Distance a player must move between awards.",
+  "file": "rare_loot",
+  "section": "GameServer",
+  "min": 0,
+  "max": 10000
+ },
+ "rlsMinTimeBetweenAwards": {
+  "category": "Rare Loot (ground)",
+  "label": "Min Time Between Awards (s)",
+  "type": "int",
+  "help": "Seconds between awards per player.",
+  "file": "rare_loot",
+  "section": "GameServer",
+  "min": 0,
+  "max": 86400
+ },
+ "baseChance": {
+  "category": "Rare Loot (space)",
+  "label": "Base Chance (%)",
+  "type": "float",
+  "help": "Chance an eligible space kill awards a chest. 0 = off.",
+  "file": "space_rare_loot",
+  "section": "SpaceRareLoot",
+  "min": 0,
+  "max": 100
+ },
+ "delaySeconds": {
+  "category": "Rare Loot (space)",
+  "label": "Cooldown (seconds)",
+  "type": "int",
+  "help": "Seconds between chest awards per player. 0 = none.",
+  "file": "space_rare_loot",
+  "section": "SpaceRareLoot",
+  "min": 0,
+  "max": 86400
+ },
+ "rareChance": {
+  "category": "Rare Loot (space)",
+  "label": "Rare Weight",
+  "type": "int",
+  "help": "Weight for Rare quality.",
+  "file": "space_rare_loot",
+  "section": "SpaceRareLoot",
+  "min": 0,
+  "max": 1000
+ },
+ "exceptionalChance": {
+  "category": "Rare Loot (space)",
+  "label": "Exceptional Weight",
+  "type": "int",
+  "help": "Weight for Exceptional quality.",
+  "file": "space_rare_loot",
+  "section": "SpaceRareLoot",
+  "min": 0,
+  "max": 1000
+ },
+ "legendaryChance": {
+  "category": "Rare Loot (space)",
+  "label": "Legendary Weight",
+  "type": "int",
+  "help": "Weight for Legendary quality.",
+  "file": "space_rare_loot",
+  "section": "SpaceRareLoot",
+  "min": 0,
+  "max": 1000
+ },
+ "debugMessages": {
+  "category": "Rare Loot (space)",
+  "label": "Debug Messages",
+  "type": "enum",
+  "help": "Shows rare loot debug messages.",
+  "file": "space_rare_loot",
+  "section": "SpaceRareLoot",
+  "options": [
+   "true",
+   "false"
+  ]
+ },
+ "spaceGcwLengthOfBattle": {
+  "category": "Space GCW",
+  "label": "Battle Length (seconds)",
+  "type": "float",
+  "help": "How long a battle lasts (shorter if ships are destroyed).",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 60,
+  "max": 86400
+ },
+ "spaceGcwPreparatoryTime": {
+  "category": "Space GCW",
+  "label": "Preparation Time (seconds)",
+  "type": "float",
+  "help": "How long the defender spawns before attackers.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 86400
+ },
+ "spaceGcwMaxSupportShips": {
+  "category": "Space GCW",
+  "label": "Max Ships per Side",
+  "type": "int",
+  "help": "Ships per side in spawn at once.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 500
+ },
+ "spaceGcwTotalSupportSpawn": {
+  "category": "Space GCW",
+  "label": "Total Ships per Battle",
+  "type": "int",
+  "help": "Total ships that can spawn in a battle.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 5000
+ },
+ "spaceGcwTatooineActive": {
+  "category": "Space GCW",
+  "label": "Tatooine Zone Active",
+  "type": "enum",
+  "help": "1 = space GCW battles run in Tatooine.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "spaceGcwTatooineDelay": {
+  "category": "Space GCW",
+  "label": "Tatooine Delay (hours)",
+  "type": "int",
+  "help": "Hours between battles in Tatooine.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 720
+ },
+ "spaceGcwCorelliaActive": {
+  "category": "Space GCW",
+  "label": "Corellia Zone Active",
+  "type": "enum",
+  "help": "1 = space GCW battles run in Corellia.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "spaceGcwCorelliaDelay": {
+  "category": "Space GCW",
+  "label": "Corellia Delay (hours)",
+  "type": "int",
+  "help": "Hours between battles in Corellia.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 720
+ },
+ "spaceGcwDantooineActive": {
+  "category": "Space GCW",
+  "label": "Dantooine Zone Active",
+  "type": "enum",
+  "help": "1 = space GCW battles run in Dantooine.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "spaceGcwDantooineDelay": {
+  "category": "Space GCW",
+  "label": "Dantooine Delay (hours)",
+  "type": "int",
+  "help": "Hours between battles in Dantooine.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 720
+ },
+ "spaceGcwLokActive": {
+  "category": "Space GCW",
+  "label": "Lok Zone Active",
+  "type": "enum",
+  "help": "1 = space GCW battles run in Lok.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "spaceGcwLokDelay": {
+  "category": "Space GCW",
+  "label": "Lok Delay (hours)",
+  "type": "int",
+  "help": "Hours between battles in Lok.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 720
+ },
+ "spaceGcwNabooActive": {
+  "category": "Space GCW",
+  "label": "Naboo Zone Active",
+  "type": "enum",
+  "help": "1 = space GCW battles run in Naboo.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "options": [
+   "1",
+   "0"
+  ]
+ },
+ "spaceGcwNabooDelay": {
+  "category": "Space GCW",
+  "label": "Naboo Delay (hours)",
+  "type": "int",
+  "help": "Hours between battles in Naboo.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 720
+ },
+ "spaceGcwTokenAward": {
+  "category": "Space GCW",
+  "label": "Token Award",
+  "type": "int",
+  "help": "Tokens per battle.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 100000
+ },
+ "spaceGcwPointAward": {
+  "category": "Space GCW",
+  "label": "GCW Point Award",
+  "type": "int",
+  "help": "GCW points per battle.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 1000000
+ },
+ "spaceGcwWinTokenModifier": {
+  "category": "Space GCW",
+  "label": "Win Token Modifier",
+  "type": "float",
+  "help": "Token multiplier for the winning side.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 50
+ },
+ "spaceGcwWinPointModifier": {
+  "category": "Space GCW",
+  "label": "Win Point Modifier",
+  "type": "float",
+  "help": "GCW point multiplier for the winning side.",
+  "file": "space_gcw",
+  "section": "GameServer",
+  "min": 0,
+  "max": 50
+ }
+}
